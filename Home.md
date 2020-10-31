@@ -25,6 +25,7 @@ los siguientes elementos:
 > Para acceder al proyecto en Azure utilice este enlace: [Oddisey Radio - Azure DevOps](https://dev.azure.com/valentinaa0055/Oddisey%20Radio/_sprints/backlog/Oddisey%20Radio%20Team/Oddisey%20Radio/Sprint%201)
 
 ## Diagrama de clases
+Se puede acceder al Diagrama de clases UML mediante el siguiente link [UML](https://app.diagrams.net/?src=about#HFALCH2000%2FProject_1%2Fmaster%2FUntitled%20Diagram.drawio)
 
 ## Estructuras de datos desarrolladas
 No se desarrollaron estructuras de datos, pero se utilizaron herramientas de c++ para guardar datos. Se utilizó principalmente <vector>, este para guardar varios tipos de datos. Una lista de canciones y una de artistas.
